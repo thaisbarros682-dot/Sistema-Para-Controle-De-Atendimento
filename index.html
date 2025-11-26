@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Controle de Atendimento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sistema de Controle de Atendimento</h1>
+        <div class="status-sistema">
+            <p>Horário do Sistema: <span id="relogio-sistema">07:00:00</span></p>
+            <p>Expediente: <span id="status-expediente">Fechado</span></p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Painel do Cliente (AC) - Totem -->
+        <section class="painel totem">
+            <h2>Totem de Atendimento (Cliente)</h2>
+            <p>Clique para retirar sua senha:</p>
+            <div class="botoes-senha">
+                <button id="btn-senha-prioritaria">Senha Prioritária (SP)</button>
+                <button id="btn-senha-geral">Senha Geral (SG)</button>
+                <button id="btn-senha-exame">Retirada de Exames (SE)</button>
+            </div>
+            <div id="senha-gerada"></div>
+        </section>
+
+        <!-- Painel do Atendente (AA) - Guichês -->
+        <section class="painel atendente">
+            <h2>Guichês de Atendimento (Atendente)</h2>
+            <button id="btn-chamar-proximo">Chamar Próximo Cliente</button>
+            <div id="guiches-status">
+                <div class="guiche" data-id="1">Guichê 1: Livre</div>
+                <div class="guiche" data-id="2">Guichê 2: Livre</div>
+                <div class="guiche" data-id="3">Guichê 3: Livre</div>
+            </div>
+        </section>
+
+        <!-- Painel de Chamadas (AS) -->
+        <section class="painel chamadas">
+            <h2>Painel de Chamadas</h2>
+            <div class="chamada-atual">
+                <h3>Senha Atual</h3>
+                <p id="senha-atual-display">-</p>
+                <h3>Guichê</h3>
+                <p id="guiche-atual-display">-</p>
+            </div>
+            <div class="ultimas-chamadas">
+                <h3>Últimas Senhas Chamadas</h3>
+                <ul id="lista-ultimas-chamadas">
+                    <li>-</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
